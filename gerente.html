@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafetería - Reportes Gerenciales</title>
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bona+Nova&family=Raleway:wght@700;900&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="build/css/app.css">
+    <style>
+        /* Estilos rápidos para las tarjetas del Dashboard */
+        .dashboard-resumen {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 4rem;
+        }
+        .tarjeta-reporte {
+            background-color: #f8f8f8;
+            padding: 3rem 2rem;
+            text-align: center;
+            border-radius: 1rem;
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+        }
+        .tarjeta-reporte h3 {
+            margin: 0 0 1rem 0;
+            font-size: 2rem;
+        }
+        .tarjeta-reporte p {
+            font-size: 3.5rem;
+            font-weight: 900;
+            color: #e9a84b; /* Color principal de tu cafetería */
+            margin: 0;
+        }
+        .tabla-reportes {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 4rem;
+            text-align: left;
+        }
+        .tabla-reportes th {
+            background-color: #333;
+            color: white;
+            padding: 1.5rem;
+            font-size: 1.8rem;
+        }
+        .tabla-reportes td {
+            padding: 1.5rem;
+            border-bottom: 1px solid #ccc;
+            font-size: 1.6rem;
+        }
+        .tabla-reportes tbody tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        .grafico-placeholder {
+            background-color: #f8f8f8;
+            height: 300px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 1rem;
+            margin-bottom: 4rem;
+            border: 2px dashed #ccc;
+        }
+    </style>
+</head>
+<body>
+    <header class="header header-inicio">
+        <div class="contenido-header contenedor">
+            <div class="barra">
+                <div class="logo">
+                    <img src="build/img/logo.svg" alt="logo cafeteria">
+                </div>
+
+                <nav class="nav-principal">
+                    <a href="index.html">Inicio</a>
+                    <a href="nosotros.html">Nosotros</a>
+                   <!-- <a href="proceso.html">Proceso</a>-->
+                    <a href="menu.html">Menú</a>
+                    <a href="galeria.html">Galería</a>
+                    <a href="contacto.html">Contacto</a>
+                    <a href="mesero.html">Mesero</a>
+                    <a href="cajero.html">Cajero</a>
+                    <a class="activo" href="gerente.html">Gerente</a>
+                    <a href="administrador.html">Administrador</a>
+                
+
+                </nav>
+            </div>
+
+            <div class="texto-header">
+                <h1>Disfruta una deliciosa taza de café</h1>
+            </div>
+        </div>
+     </header>
+
+    <main class="contenedor contenido-principal">
+        <h2 id="ventas">Resumen del Día</h2>
+        
+        <div class="dashboard-resumen">
+            <div class="tarjeta-reporte">
+                <h3>Ventas Totales</h3>
+                <p>$1,450.00</p>
+            </div>
+            <div class="tarjeta-reporte">
+                <h3>Comandas Atendidas</h3>
+                <p>42</p>
+            </div>
+            <div class="tarjeta-reporte">
+                <h3>Mesa más Ocupada</h3>
+                <p>Mesa 2</p>
+            </div>
+        </div>
+
+
+        <h2 id="platillos">Platillos Más Vendidos</h2>
+        <table class="tabla-reportes">
+            <thead>
+                <tr>
+                    <th>Posición</th>
+                    <th>Nombre del Platillo</th>
+                    <th>Categoría</th>
+                    <th>Cantidad Vendida</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Capuchino Vainilla</td>
+                    <td>Bebidas Calientes</td>
+                    <td>28 unidades</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Pastel de Chocolate</td>
+                    <td>Postres</td>
+                    <td>15 unidades</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Café Americano</td>
+                    <td>Bebidas Calientes</td>
+                    <td>12 unidades</td>
+                </tr>
+            </tbody>
+        </table>
+    </main>
+
+    <footer class="footer">
+        <div class="contenedor contenido-footer">
+            <div class="footer-box">
+                <h3>Cafetería</h3>
+                <p>Sistema interno - Rol de Gerente</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
